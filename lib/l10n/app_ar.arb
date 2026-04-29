@@ -1,0 +1,443 @@
+{
+    "@@locale": "ar",
+    "@ayahX": {
+        "placeholders": {
+            "number": {
+                "type": "Object"
+            }
+        }
+    },
+    "@books_count": {
+        "placeholders": {
+            "count": {
+                "type": "Object"
+            }
+        }
+    },
+    "@days_ago": {
+        "placeholders": {
+            "count": {
+                "type": "String"
+            }
+        }
+    },
+    "@error_reading_heading": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "@hadith_number_label": {
+        "placeholders": {
+            "number": {
+                "type": "String"
+            }
+        }
+    },
+    "@juzX": {
+        "placeholders": {
+            "number": {
+                "type": "Object"
+            }
+        }
+    },
+    "@months_ago": {
+        "placeholders": {
+            "count": {
+                "type": "String"
+            }
+        }
+    },
+    "@page_x_of_y": {
+        "placeholders": {
+            "current": {
+                "type": "Object"
+            },
+            "total": {
+                "type": "Object"
+            }
+        }
+    },
+    "@prayer_notification_body": {
+        "placeholders": {
+            "prayer": {
+                "type": "Object"
+            },
+            "location": {
+                "type": "Object"
+            }
+        }
+    },
+    "@prayer_notification_title": {
+        "placeholders": {
+            "prayer": {
+                "type": "Object"
+            }
+        }
+    },
+    "@subscribers_count": {
+        "placeholders": {
+            "count": {
+                "type": "String"
+            }
+        }
+    },
+    "@surahX": {
+        "placeholders": {
+            "number": {
+                "type": "Object"
+            }
+        }
+    },
+    "@videos_count_label": {
+        "placeholders": {
+            "count": {
+                "type": "String"
+            }
+        }
+    },
+    "@years_ago": {
+        "placeholders": {
+            "count": {
+                "type": "String"
+            }
+        }
+    },
+    "about_app": "عن التطبيق",
+    "about_description": "قرآني بقلبي هو رفيقك الشامل لقراءة وفهم القرآن الكريم، مع أحكام التجويد ومواقيت الصلاة ومحتوى إسلامي متنوع.",
+    "about_title": "عن قرآني بقلبي",
+    "add_bookmark": "إضافة علامة",
+    "adhan_duas": "أدعية الأذان",
+    "adhkar_and_hijri": "الأذكار • الأدعية • التقويم الهجري",
+    "after_prayer_azkar": "أذكار بعد الصلاة",
+    "after_prayer_dhikr": "أذكار بعد الصلاة",
+    "app_features_title": "مميزات التطبيق",
+    "app_info": "معلومات عن التطبيق",
+    "app_name": "قرآني",
+    "app_name_full": "قرآني بقلبي",
+    "app_name_splash": "قرآني بقلبي ✨",
+    "app_subtitle": "تطبيق إسلامي شامل لكل مسلم",
+    "app_version": "الإصدار 1.0.0",
+    "arabic": "العربية",
+    "arabic_channels": "القنوات العربية",
+    "arabicc": "العربية",
+    "articles": "المقالات",
+    "asr": "العصر",
+    "assalamu_alaikum": "السلام عليكم،",
+    "audio_with_notifications": "استماع مع إشعارات التشغيل",
+    "autoscroll_fast": "سرعة سريعة",
+    "autoscroll_medium": "سرعة متوسطة",
+    "autoscroll_slow": "سرعة بطيئة",
+    "ayah": "آية",
+    "ayahX": "{number} آية",
+    "ayah_count_label": "عدد الآيات",
+    "ayah_label": "الآية",
+    "ayahs": "آيات",
+    "azkar": "الأذكار",
+    "base_font_size": "حجم الخط الأساسي",
+    "bidaya_nihaya": "البداية والنهاية لابن كثير",
+    "book": "كتاب",
+    "book_reader_title": "قارئ الكتاب",
+    "bookmark_saved": "تم حفظ الآية في العلامات المرجعية",
+    "bookmarks": "العلامات المرجعية",
+    "books": "كتب اسلاميه",
+    "booksHadiths": "كتب الاحاديث",
+    "books_count": "{count} كتب",
+    "books_hadiths": "كتب الأحاديث",
+    "children_ruqyah": "رقية الأطفال",
+    "choose_channel": "اختر القناة",
+    "choose_language": "اختر اللغة",
+    "choose_scroll_speed": "اختر سرعة التمرير",
+    "close": "إغلاق",
+    "comprehensive_duas": "جوامع الدعاء",
+    "contact_email": "support@myquran.app",
+    "contact_us": "اتصل بنا",
+    "continue_reading": "مواصلة القراءة",
+    "copied_to_clipboard": "تم النسخ إلى الحافظة",
+    "copy_hadith": "نسخ الحديث",
+    "daily_reminders": "تذكيرات يومية",
+    "daily_worship_companion": "رفيقك اليومي للعبادة",
+    "dark_mode": "الوضع الليلي",
+    "days_ago": "منذ {count} يوم",
+    "developer": "المطور",
+    "device_no_sensors": "الجهاز لا يحتوي على مستشعرات!",
+    "dhikr_and_surah_virtues": "أذكار وفضائل سور",
+    "dhikr_virtues": "فضائل الذكر",
+    "dhuhr": "الظهر",
+    "done": "تم",
+    "enable_location": "يرجى تفعيل الموقع للعثور على القبلة",
+    "english": "الإنجليزية",
+    "english_channels": "القنوات الانجليزية",
+    "english_translation": "الترجمة الإنجليزية",
+    "englishh": "الانجليزية",
+    "error_bad_certificate": "خطأ في شهادة الأمان بالخادم",
+    "error_cancel": "تم إلغاء الطلب بالخادم",
+    "error_connection_timeout": "انتهت مهلة الاتصال بالخادم",
+    "error_general_api": "حدث خطأ في عرض البيانات، برجاء الإبلاغ عن المشكلة في الإعدادات قسم المشاكل والاقتراحات",
+    "error_no_internet": "لا يوجد اتصال بالإنترنت",
+    "error_not_found": "الصفحة المطلوبة غير موجودة، برجاء المحاولة لاحقاً",
+    "error_occurred": "حدث خطأ ما",
+    "error_reading_heading": "خطأ في قراءة الاتجاه: {error}",
+    "error_receive_timeout": "انتهت مهلة استقبال البيانات",
+    "error_send_timeout": "انتهت مهلة إرسال البيانات",
+    "error_server": "هناك مشكلة في الخادم، برجاء المحاولة لاحقاً",
+    "error_unknown": "حدث خطأ غير متوقع، برجاء المحاولة مرة أخرى أو الإبلاغ عن المشكلة في الإعدادات",
+    "evening_azkar": "أذكار المساء",
+    "evening_dhikr": "أذكار المساء",
+    "evil_eye_azkar": "أذكار العين والحسد",
+    "facing_makkah": "أنت تواجه القبلة الآن!",
+    "fajr": "الفجر",
+    "faqs": "الأسئلة الشائعة",
+    "favorites": "المفضلة",
+    "feature_azkar_desc": "أذكار الصباح والمساء، الرقية الشرعية، أدعية متنوعة، ومسبحة إلكترونية ذكية.",
+    "feature_azkar_title": "الأذكار",
+    "feature_hadiths_desc": "مجموعة من الأحاديث النبوية الشريفة.",
+    "feature_hadiths_title": "الأحاديث النبوية",
+    "feature_library_desc": "مكتبة تضم مقالات وكتب إسلامية وخطب مكتوبة للاستفادة منها في كل وقت.",
+    "feature_library_title": "المكتبة والخطب",
+    "feature_prayer_desc": "مواقيت دقيقة بناءً على موقعك الجغرافي مع تنبيهات وتحديد الوقت المتبقي للصلاة القادمة.",
+    "feature_prayer_title": "مواقيت الصلاة",
+    "feature_qibla_desc": "بوصلة دقيقة وعرض للخريطة لتحديد اتجاه القبلة من أي مكان في العالم.",
+    "feature_qibla_title": "اتجاه القبلة",
+    "feature_quran_desc": "قراءة القرآن الكريم بالرسم العثماني، التفسير الميسر، أحكام التجويد الملونة، والاستماع لأشهر القراء.",
+    "feature_quran_title": "القرآن الكريم",
+    "feature_radio_desc": "بث مباشر لإذاعة القرآن الكريم من القاهرة تعمل في الخلفية بحجم بيانات قليل.",
+    "feature_radio_title": "إذاعة القرآن",
+    "feature_videos_desc": "فيديوهات إسلامية نافعة ومؤثرة مع توفر ميزة تحميل الفيديوهات لمشاهدتها بدون إنترنت.",
+    "feature_videos_title": "محتوى مرئي",
+    "feedback_empty_msg_error": "برجاء كتابة رسالتك أولاً",
+    "feedback_hint": "أخبرنا برأيك أو بأي مشكلة واجهتك",
+    "feedback_hint_write_here": "اكتب هنا...",
+    "feedback_send": "إرسال",
+    "feedback_success": "تم إرسال رسالتك بنجاح، شكراً لك",
+    "feedback_title": "المشاكل والاقتراحات",
+    "fetching_location": "جاري جلب الموقع...",
+    "finding_qibla": "جاري تحديد اتجاه القبلة...",
+    "font_and_tajweed_control": "تحكم كامل في الخط وألوان التجويد",
+    "font_size": "حجم الخط",
+    "font_type": "نوع الخط",
+    "food_drink_azkar": "أذكار الطعام والشراب",
+    "friday_short": "ج",
+    "funeral_duas": "أدعية للميت",
+    "general_appearance": "المظهر العام",
+    "general_duas": "أدعية عامة",
+    "ghunnah": "الغنة",
+    "gregorian_calendar": "التقويم الميلادي",
+    "gregorian_calendar_summary": "التقويم الميلادي لعام {year} م",
+    "gregorian_date": "التاريخ الميلادي",
+    "gregorian_suffix": "م",
+    "hadith": "حديث",
+    "hadith_copied": "تم نسخ الحديث",
+    "hadith_number_label": "الحديث {number}",
+    "hadith_of_the_day": "حديث اليوم",
+    "hadiths": "أحاديث",
+    "hajj_umrah_duas": "أدعية الحج والعمرة",
+    "hijri_calendar": "التقويم الهجري",
+    "hijri_calendar_summary": "التقويم الهجري لعام {year} هـ",
+    "hijri_date": "التاريخ الهجري",
+    "hijri_month_1": "محرم",
+    "hijri_month_10": "شوال",
+    "hijri_month_11": "ذو القعدة",
+    "hijri_month_12": "ذو الحجة",
+    "hijri_month_2": "صفر",
+    "hijri_month_3": "ربيع الأول",
+    "hijri_month_4": "ربيع الآخر",
+    "hijri_month_5": "جمادى الأولى",
+    "hijri_month_6": "جمادى الآخرة",
+    "hijri_month_7": "رجب",
+    "hijri_month_8": "شعبان",
+    "hijri_month_9": "رمضان",
+    "hijri_suffix": "هـ",
+    "holy_quran": "القرآن الكريم",
+    "home_azkar": "أذكار المنزل",
+    "idgham": "الإدغام",
+    "ikhfa": "الإخفاء",
+    "increase_me_knowledge": "وَقُل رَّبِّ زِدْنِي عِلْمًا",
+    "iqlab": "الإقلاب",
+    "isha": "العشاء",
+    "islamic_content": "محتوى إسلامي",
+    "juz": "الجزء",
+    "juzX": "الجزء {number}",
+    "juzs": "الأجزاء",
+    "khutab": "خطب",
+    "language": "English",
+    "language_title": "اللغة",
+    "last_ayah_read": "آخر آية تمت قراءتها",
+    "last_read": "آخر قراءة",
+    "last_reading_saved": "آخر قراءة محفوظة تلقائيًا",
+    "library": "المكتبة",
+    "light_mode": "الوضع الفاتح",
+    "live_stream": "بث مباشر",
+    "loading": "جاري التحميل...",
+    "location_permission_denied": "تم رفض إذن الموقع",
+    "location_placeholder": "القاهرة، مصر",
+    "login": "تسجيل الدخول",
+    "madda": "المدود",
+    "maghrib": "المغرب",
+    "makkah": "مكة المكرمة",
+    "meaning_of_dua": "معنى الدعاء",
+    "mecca": "مكة",
+    "meccan": "مكية",
+    "medina": "المدينة",
+    "medinan": "مدنية",
+    "monday_short": "ن",
+    "months_ago": "منذ {count} شهر",
+    "more_videos": "المزيد من الفيديوهات",
+    "morning_azkar": "أذكار الصباح",
+    "morning_dhikr": "أذكار الصباح",
+    "mosque_azkar": "أذكار المسجد",
+    "names_allah": "أسماء الله الحسنى",
+    "next": "التالي",
+    "next_prayer": "الصلاة القادمة",
+    "no_book_data": "لا توجد بيانات لهذا الكتاب",
+    "no_bookmarks": "لا توجد علامات مرجعية",
+    "no_data_available": "لا توجد بيانات متاحة",
+    "no_description_available": "لا يوجد وصف",
+    "no_favorites": "لا توجد مفضلات",
+    "no_internet": "لا يوجد اتصال بالإنترنت",
+    "no_internet_connection": "لا يوجد اتصال بالإنترنت",
+    "no_pdf_content": "لا يوجد محتوى PDF لهذه المقالة",
+    "no_search_results": "لا توجد نتائج بحث لهذا النص",
+    "no_videos": "لا يوجد فيديوهات متاحة حالياً",
+    "notifications": "الإشعارات",
+    "now_playing": "جاري التشغيل...",
+    "number_of_hadiths": "عدد الاحاديث",
+    "other_rules": "أحكام أخرى",
+    "page_x_of_y": "صفحة {current} من {total}",
+    "please_check_network": "يرجى التأكد من اتصالك بالشبكة للمتابعة",
+    "prayer_alerts": "تنبيهات الصلاة",
+    "prayer_features": "مواقيت الصلاة • الأذان • القبلة",
+    "prayer_notification_body": "حان وقت صلاة {prayer} في {location}",
+    "prayer_notification_title": "صلاة {prayer}",
+    "prayer_times": "أوقات الصلاة",
+    "previous": "السابق",
+    "privacy_changes_content": "قد نقوم بتحديث سياسة الخصوصية الخاصة بنا من وقت لآخر. يُنصح بمراجعة هذه الصفحة بشكل دوري للوقوف على أي تغييرات. سيتم إعلامك بأي تغييرات جوهرية عند تحديث التطبيق.",
+    "privacy_changes_title": "التغييرات في سياسة الخصوصية",
+    "privacy_contact_content": "إذا كان لديك أي أسئلة أو استفسارات بخصوص سياسة الخصوصية أو كيفية تعامل التطبيق مع بياناتك، يرجى التواصل معنا عبر ميزة \"مشاكل واقتراحات\" داخل إعدادات التطبيق.",
+    "privacy_contact_title": "تواصل معنا",
+    "privacy_description": "خصوصيتك تهمنا. نحن لا نجمع أي بيانات شخصية.",
+    "privacy_internet_content": "يستخدم التطبيق الاتصال بالإنترنت من أجل جلب محتوى متجدد مثل:\n• تلاوات القرآن الكريم الصوتية.\n• قائمة الفيديوهات والمحتوى المرئي.\n• البث المباشر لإذاعة القرآن الكريم.\n• قوائم الكتب والأحاديث المحدثة.",
+    "privacy_internet_title": "صلاحية الإنترنت (Internet)",
+    "privacy_intro_content": "نحن في تطبيق \"قرآني بقلبي\" نولي أهمية كبرى لخصوصية مستخدمينا. توضح هذه السياسة كيفية استخدامنا للصلاحيات المطلوبة والبيانات داخل التطبيق. نود التأكيد على أن تطبيقنا لا يقوم بجمع أو تخزين أو مشاركة أي بيانات شخصية مع أطراف خارجية.",
+    "privacy_intro_title": "مقدمة",
+    "privacy_last_updated": "آخر تحديث: مارس 2026",
+    "privacy_location_content": "نطلب الوصول إلى الموقع الجغرافي الخاص بك (تحديد الموقع الدقيق أو التقريبي) لغرض وحيد وهو:\n\n• حساب مواقيت الصلاة بدقة فائقة حسب مدينتك.\n• تحديد اتجاه القبلة باستخدام البوصلة.\n\nلا يتم إرسال موقعك لأي خوادم خارجية، وتتم جميع الحسابات محلياً على جهازك.",
+    "privacy_location_title": "صلاحية الموقع الجغرافي (Location)",
+    "privacy_policy": "سياسة الخصوصية",
+    "privacy_policy_title": "سياسة الخصوصية لتطبيق \"قرآني بقلبي\"",
+    "privacy_security_content": "بما أننا لا نجمع بيانات شخصية في الأساس، فليس هناك أي خطر لاختراق بياناتك من خلالنا. جميع تفضيلاتك (مثل الإشارات المرجعية أو إعدادات الخط) وتاريخ القراءة يتم حفظها على جهازك الشخصي فقط باستخدام قواعد بيانات محلية.",
+    "privacy_security_title": "أمن البيانات وحمايتها",
+    "privacy_storage_content": "يحتاج التطبيق للوصول إلى وحدة التخزين الداخلي (أو معرض الصور والفيديوهات) من أجل:\n\n• تحميل الفيديوهات الإسلامية التي تختارها بغرض مشاهدتها لاحقاً بدون إنترنت.\n• حفظ هذه المقاطع مباشرة في مجلد التنزيلات الخاص بجهازك.\n\nالتطبيق لا يطلع على ملفاتك أو صورك الشخصية، بل تقتصر الصلاحية على قراءة و كتابة الفيديوهات التي يطلب التطبيق نفسه تحمليها.",
+    "privacy_storage_title": "صلاحية التخزين (Storage & Media)",
+    "prophets_duas": "أدعية الأنبياء",
+    "qalaqah": "القلقلة",
+    "qibla": "القبلة",
+    "qibla_direction": "اتجاه القبلة",
+    "quran_radio": "إذاعة القرآن الكريم",
+    "quran_stations": "إذاعات القرآن",
+    "quran_virtues": "فضائل القرآن",
+    "rabbana_duas": "أدعية من القرءان الكريم",
+    "radio": "الراديو",
+    "rate_app": "تقييم التطبيق",
+    "read_article": "قراءة المقال",
+    "read_khotba": "إقرأ الخطبة",
+    "read_more": "اقرأ المزيد",
+    "read_quran_your_way": "اقرأ القرآن بطريقتك",
+    "reading_settings": "إعدادات القراءة",
+    "remaining": "الوقت المتبقي",
+    "remove_bookmark": "إزالة العلامة",
+    "retry": "إعادة المحاولة",
+    "ruqyah_sharia": "الرقية الشرعية",
+    "sajda": "سجدة",
+    "sajda_label": " ۩ (سجدة)",
+    "saturday_short": "س",
+    "search": "البحث",
+    "search_and_understand": "ابحث وافهم بعمق",
+    "search_books": "البحث في الكتب...",
+    "search_by_surah_or_verse": "بحث بالسورة أو رقم الآية",
+    "search_hint": "بحث في سور القرآن الكريم...",
+    "search_placeholder": "ابحث عن سورة أو آية...",
+    "search_start_msg": "ابحث عن أي كلمة أو آية في القرآن الكريم",
+    "settings": "الإعدادات",
+    "share_app": "مشاركة التطبيق",
+    "share_link": "مشاركة الرابط",
+    "share_verses": "مشاركة الآيات بسهولة",
+    "share_video": "مشاركة كفيديو",
+    "short_description_placeholder": "وصف قصير للمحتوى...",
+    "sleep_ruqyah": "رقية النوم",
+    "sleeping_azkar": "أذكار النوم",
+    "sleeping_dhikr": "أذكار النوم",
+    "soon_inshaallah": "قريباً إن شاء الله",
+    "start_now": "ابدأ الآن",
+    "start_searching_now": "ابدأ البحث الآن",
+    "stories": "قصص",
+    "story": "قصة",
+    "subscribers_count": "{count} مشترك",
+    "sunday_short": "ح",
+    "sunrise": "الشروق",
+    "surahX": "سورة {number}",
+    "surah_details": "تفاصيل السورة",
+    "surah_info_placeholder": "مكية • 7 آيات",
+    "surah_name_placeholder": "اسم السورة",
+    "surahs": "السور",
+    "tafsir_ar_en": "تفسير عربي وإنجليزي",
+    "tafsir_error": "خطأ في تحميل التفسير",
+    "tafsir_label": "التفسير:",
+    "tafsir_moyassar": "التفسير الميسر",
+    "tafsir_not_available": "التفسير غير متوفر",
+    "tajweed_color_guide": "دليل ألوان التجويد",
+    "tajweed_examples": "أمثلة:",
+    "tajweed_ghunnah_desc": "صوت يخرج من الخيشوم، ويكون في النون والميم المشددتين، وفي الإدغام بغنة.",
+    "tajweed_ghunnah_example_1": "الغنة: إِ<span class=\"ghunnah\">نَّ</span>، أَمّـ<span class=\"ghunnah\">ا</span> (الميم المشددة)",
+    "tajweed_ghunnah_example_2": "إدغام بغنة: مَ<span class=\"idgham_ghunnah\">ن ي</span>َقُولُ، لَهُبٍ <span class=\"idgham_ghunnah\">وَّ</span>تَبَّ",
+    "tajweed_ghunnah_title": "الغنة والإدغام بغنة (اللون الأخضر)",
+    "tajweed_guide": "دليل أحكام التجويد",
+    "tajweed_guide_intro": "هذا الدليل يساعدك على فهم الألوان المستخدمة في المصحف لتسهيل قراءة القرآن بالتجويد الصحيح.",
+    "tajweed_ikhfa_desc": "نطق الحرف بحالة بين الإظهار والإدغام مع بقاء الغنة.",
+    "tajweed_ikhfa_example_1": "إخفاء حقيقي: مِ<span class=\"ikhafa\">ن ت</span>حتها، مِ<span class=\"ikhafa\">ن ج</span>وع",
+    "tajweed_ikhfa_example_2": "إخفاء شفوي: ترميه<span class=\"ikhafa_shafawi\">م ب</span>حجارة",
+    "tajweed_ikhfa_title": "الإخفاء (اللون الأزرق)",
+    "tajweed_iqlab_desc": "قلب النون الساكنة أو التنوين ميماً مخفاة عند ملاقاتها للباء.",
+    "tajweed_iqlab_example_1": "الإقلاب: مِ<span class=\"iqlab\">نۢ</span> بَعْدِ، سَمِيعٌ <span class=\"iqlab\">ۢ</span>بَصِيرٌ",
+    "tajweed_iqlab_title": "الإقلاب (اللون الوردي الغامق)",
+    "tajweed_madd_desc": "إطالة الصوت بحرف من أحرف المد (الألف، الواو، الياء).",
+    "tajweed_madd_example_1": "المد الطبيعي: قَ<span>ا</span>لَ، يَقُ<span>و</span>لُ",
+    "tajweed_madd_example_2": "المد الجائز: فِ<span class=\"madda_permissible\">يٓ</span> أَيَّامٍ، قَالُ<span class=\"madda_permissible\">وٓ</span>ा۟ أَنُؤْمِنُ",
+    "tajweed_madd_example_3": "المد الواجب: جَ<span class=\"madda_obligatory\">آ</span>ءَ، سُ<span class=\"madda_obligatory\">وٓ</span>ءُ",
+    "tajweed_madd_title": "المدود (اللون الأحمر والوردي)",
+    "tajweed_other_desc": "تشمل همزة الوصل، اللام الشمسية، والإدغام بغير غنة.",
+    "tajweed_other_example_1": "همزة وصل: <span class=\"ham_wasl\">ٱ</span>هْدِنَا",
+    "tajweed_other_example_2": "لام شمسية: <span class=\"laam_shamsiyah\">ٱل</span>ـشَّمْسُ",
+    "tajweed_other_example_3": "إدغام بغير غنة: غَفُورٌ <span class=\"idgham_wo_ghunnah\">رَّ</span>حِيمٌ",
+    "tajweed_other_title": "أحكام أخرى (اللون الرمادي)",
+    "tajweed_qalaqah_desc": "اضطراب الصوت عند النطق بالحرف الساكن (ق، ط، ب، ج، د).",
+    "tajweed_qalaqah_example_1": "القلقلة: يَقْـ<span class=\"qalaqah\">طُ</span>لُونَ، مُبْـ<span class=\"qalaqah\">صِ</span>رَةً، أَجْـ<span class=\"qalaqah\">رٌ</span>",
+    "tajweed_qalaqah_title": "القلقلة (اللون البرتقالي الغامق)",
+    "tajweed_rules_summary": "ملخص أحكام التجويد",
+    "theme": "المظهر",
+    "thursday_short": "خ",
+    "tilt_degree": "درجة الميل",
+    "today_label": "اليوم",
+    "toilet_azkar": "أذكار الخلاء",
+    "translation_not_available": "الترجمة غير متوفرة",
+    "try_again": "حاول مجددا",
+    "tuesday_short": "ث",
+    "unknown_label": "غير معروف",
+    "user_name_placeholder": "قرآني بقلبي ✨",
+    "various_duas": "أدعية متنوعة",
+    "version": "الإصدار",
+    "video": "فيديو",
+    "video_download_error": "فشل تحميل الفيديو أو تم رفض الإذن",
+    "video_download_success": "تم حفظ الفيديو في مجلد التنزيلات بنجاح ✅",
+    "videos": "فيديوهات",
+    "videos_count_label": "{count} فيديو",
+    "view_as_mushaf": "العرض كمصحف",
+    "view_khotba": "عرض الخطبة",
+    "view_modes": "عرض بالآيات أو السور أو الأجزاء",
+    "wait_loading_quran": "الرجاء الانتظار حتى تحميل بيانات القرآن",
+    "wake_up_azkar": "أذكار الاستيقاظ",
+    "wednesday_short": "ر",
+    "wudu_azkar": "أذكار الوضوء",
+    "years_ago": "منذ {count} سنة"
+}
